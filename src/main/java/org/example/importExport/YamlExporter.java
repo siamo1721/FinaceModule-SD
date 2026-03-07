@@ -1,16 +1,15 @@
 package org.example.importExport;
 
-import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
 
-
 @Component
-@RequiredArgsConstructor
-public class JsonDataExporter implements DataExporter {
-
+public class YamlExporter implements DataExporter {
 
     @Override
     public void exportAll(String path) {
 
+        System.out.println("Exporting YAML to " + path);
+
     }
+
 }

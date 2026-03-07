@@ -17,7 +17,7 @@ public class CategoryServiceImpl implements CategoryService {
 
     @Override
     public Category create(String name, OperationType type) {
-        Category category = new Category(UUID.randomUUID(), type);
+        Category category = new Category(UUID.randomUUID(), name, type);
         categoryRepository.save(category);
         return category;
     }

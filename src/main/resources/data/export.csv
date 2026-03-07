@@ -1,0 +1,5 @@
+id,type,bankAccountId,amount,date,description,categoryId
+2cf0a2ca-d4c9-4369-b49d-536ec139e631,INCOME,9b5c8120-c9b3-4125-88a3-eea7ff33a1ca,80000,2026-03-07,Зарплата за месяц,9ce2438d-c503-45cf-91e4-2a03bb01b73e
+052b1cb6-1e60-49c0-91bf-ab4c4ee1913e,EXPENSE,9b5c8120-c9b3-4125-88a3-eea7ff33a1ca,5000,2026-03-07,Аптека,dda998e6-92bf-4f4d-b4f5-3156de505e7b
+6af0ef68-ac67-40ee-bd85-00232dba6f8a,INCOME,9b5c8120-c9b3-4125-88a3-eea7ff33a1ca,1200,2026-03-07,Кэшбэк по карте,66196eeb-c91f-4f1f-9056-8b54af5fbeb7
+40f45952-42ed-46f4-937f-5e32b8bdae38,EXPENSE,9b5c8120-c9b3-4125-88a3-eea7ff33a1ca,3500,2026-03-07,Ужин в ресторане,f360caee-61fa-4259-9a19-b5967ed8b098
