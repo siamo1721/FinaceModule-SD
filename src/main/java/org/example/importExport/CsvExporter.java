@@ -5,9 +5,10 @@ import org.springframework.stereotype.Component;
 
 @Component
 @RequiredArgsConstructor
-public class CsvDataImporter implements DataImporter{
+public class CsvExporter implements DataExporter{
     @Override
-    public void importAll(String path) {
+    public void exportAll(String path) {
+        System.out.println("Exporting CSV to " + path);
 
     }
 }

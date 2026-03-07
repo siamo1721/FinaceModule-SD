@@ -10,8 +10,9 @@ public class Category {
     private final OperationType type;
     private String name;
 
-    public Category(UUID id, OperationType type) {
+    public Category(UUID id, String name, OperationType type) {
         this.id = id;
+        this.name = name;
         this.type = type;
     }
 }

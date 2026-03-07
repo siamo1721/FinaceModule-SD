@@ -12,11 +12,12 @@ public class BankAccount {
     private String nameAccount;
     private BigDecimal balance;
 
-    public BankAccount (UUID id, String nameAccount, BigDecimal balance){
+    public BankAccount(UUID id, String nameAccount, BigDecimal balance) {
         this.id = id;
         this.nameAccount = nameAccount;
-        this.balance = BigDecimal.ZERO;
+        this.balance = balance;
     }
+
 
     public void applyOperation(Operation operation) {
         if (operation.getType() == OperationType.INCOME) {
