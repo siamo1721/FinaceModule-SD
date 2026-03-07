@@ -1,0 +1,10 @@
+
+  {
+    "id": "11111111-1111-1111-1111-111111111111",
+    "type": "INCOME",
+    "bankAccountId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+    "amount": 50000,
+    "date": "2026-03-07",
+    "description": "Зарплата за март",
+    "categoryId": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb"
+  }
